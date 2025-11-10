@@ -1,4 +1,4 @@
-# 📘 Vecna’s Spellbook
+# Vecna’s Spellbook
 
 ---
 
@@ -12,7 +12,7 @@ Vecna may activate **one ability per main phase**.
 
 ---
 
-## 🩸 Tier I — *The Whispering Dead*
+## Tier I — *The Whispering Dead*
 
 **Loyalty 15–20**
 
@@ -46,7 +46,7 @@ Vecna may activate **one ability per main phase**.
 
 ---
 
-## ⚰️ Tier III — *The Unsealed Tomb*
+## Tier III — *The Unsealed Tomb*
 
 **Loyalty 31–40**
 
@@ -63,7 +63,7 @@ Vecna may activate **one ability per main phase**.
 
 ---
 
-## 🕯️ Tier IV — *Vecna, Whisperer of the End*
+## Tier IV — *Vecna, Whisperer of the End*
 
 **Loyalty 41+**
 *Enters as Planeswalker*
