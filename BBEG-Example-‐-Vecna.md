@@ -6,7 +6,7 @@
 
 Vecna may activate **one ability per main phase**.
 
-1. Roll 2 **d20** at each main phase to select an ability. Pick which roll to take.
+* Roll 2 **d20** at each main phase to select an ability. Pick which roll to take.
 * Abilities can be passive or active.
 * Some abilities add loyalty, some cost loyalty, some are purely narrative.
 
@@ -39,8 +39,8 @@ Vecna may activate **one ability per main phase**.
 | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------- | --------- | -------------------------------------------- |
 | **Essence Devourer**             | Each opponent sacrifices a creature. Vecna gains 2 loyalty per sacrifice.                                                    | +2      | 6–10      | “Your soul is nourishment, your bones mine.” |
 | **Secrets Unbound**              | Each player mills three cards. Roll a d12. Vecna may cast one exiled or milled spell ≤ result without paying its mana cost.  | 0       | 11–14     | “Knowledge cannot remain hidden from me.”    |
-| **Necrotic Surge**               | Roll a d20. Create X 2/2 black Zombies, X = result ÷ 4. Each player mills X cards.                                           | −3      | 15–17     | “From death springs an army of shadows.”     |
 | **Chains of the Lich**           | Choose a creature an opponent controls at random. Roll d10. On 6–10, gain control. On 1–5, it gains “Lose 3 life at upkeep.” | −2      | 18–19     | “Bound by chains unseen, you are mine.”      |
+| **Necrotic Surge**               | Roll a d20. Create X 2/2 black Zombies, X = result ÷ 4. Each player mills X cards.                                           | −3      | 15–17     | “From death springs an army of shadows.”     |
 | **Command the Damned**           | Return up to one creature from any graveyard to the battlefield under Vecna’s control. It becomes a black Zombie.            | −4      | 1–5       | “Your corpses heed my command.”              |
 | **Phylactery Pulse** *(Passive)* | Whenever Vecna would lose loyalty, roll d6. On 4–6, prevent that loss.                                                       | —       | Always    | “My phylactery guards me from folly.”        |
 
