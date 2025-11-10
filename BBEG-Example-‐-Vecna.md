@@ -29,7 +29,7 @@ Vecna may activate **one ability per main phase**.
 
 ---
 
-## 💀 Tier II — *The Ascendant Rot*
+## Tier II — *The Ascendant Rot*
 
 **Loyalty 21–30**
 
