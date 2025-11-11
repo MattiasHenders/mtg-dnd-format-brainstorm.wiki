@@ -8,7 +8,7 @@ The world itself begins to resist the party’s advance.
 
 **Environment — Encounter**
 
-**Revealed Effect:** Each player rolls a d20. On 10 or less, they create a tapped 2/2 Soldier token. On 11+, the DM creates one instead.
+**Revealed Effect:** Each player rolls a d20. On 10 or less, they create a tapped 2/2 Soldier token. On 11+, the DM creates two instead.
 
 **Static Effect:** Whenever a creature dies, the DM adds 1 loyalty to the BBEG.
 
@@ -74,7 +74,7 @@ The world itself begins to resist the party’s advance.
 
 **Revealed Effect:** Each player reveals their hand. The DM may choose one nonland card among them; its owner discards it.
 
-**Static Effect:** Spells your opponents cast cost {1} more.
+**Static Effect:** Spells cost {1} more.
 
 **Progress:** When the party casts ten or more spells, clear this Environment.
 
@@ -88,11 +88,11 @@ The world itself begins to resist the party’s advance.
 
 **Environment — Trial**
 
-**Revealed Effect:** Roll a d20. On 1–10, the DM deals 3 damage to any target. On 11+, each player deals 2 damage to any target.
+**Revealed Effect:** Roll a d20. On 1–10, the DM deals 3 damage to any target. On 11-14, nothing happens. On 15-20, each player deals 2 damage to any target.
 
 **Static Effect:** Whenever a player casts a spell, roll a d6. On 6, it deals 2 damage to them.
 
-**Progress:** When players collectively take 20 damage from noncombat sources, clear this Environment.
+**Progress:** When players collectively take 15 damage from noncombat sources, clear this Environment.
 
 **When Cleared:** The DM adds 2 loyalty.
 
@@ -142,7 +142,7 @@ The world itself begins to resist the party’s advance.
 
 **Progress:** When there are no creatures with flying on the battlefield, clear this Environment.
 
-**When Cleared:** Each player gains 3 life.
+**When Cleared:** Each player gains 5 life.
 
 > *“The ceiling breathes.”*
 
@@ -154,7 +154,7 @@ The world itself begins to resist the party’s advance.
 
 **Revealed Effect:** Tap all creatures.
 
-**Static Effect:** Creatures don’t untap during their controllers’ untap steps unless they roll a d6 and get 5–6.
+**Static Effect:** Creatures don’t untap during their controllers’ untap steps. On your upkeep roll a d6. On 5–6, untap all your permanents.
 
 **Progress:** When all players control an untapped creature, clear this Environment.
 
@@ -170,9 +170,9 @@ The world itself begins to resist the party’s advance.
 
 **Revealed Effect:** Each player sacrifices a creature.
 
-**Static Effect:** Whenever a creature dies, the DM adds 1 loyalty.
+**Static Effect:** Whenever a creature dies, the DM adds 1 loyalty. All creatures gain, "0: Sacrifice this creature"
 
-**Progress:** When five creatures have died this way, clear this Environment.
+**Progress:** When five creatures have died in this Environment, clear this Environment.
 
 **When Cleared:** Each player creates a Treasure token.
 
@@ -184,13 +184,13 @@ The world itself begins to resist the party’s advance.
 
 **Environment — Realm**
 
-**Revealed Effect:** Roll a d20 for each creature. On 1–5, return it to its owner’s hand.
+**Revealed Effect:** Each player rolls a d20. On 1, return all creatures to its owner’s hand, on 2-10, return target creature to its owners hand.
 
 **Static Effect:** Nonflying creatures get -1/-1.
 
 **Progress:** When there are no tapped creatures on the battlefield, clear this Environment.
 
-**When Cleared:** Each player may play an additional land this turn.
+**When Cleared:** Each player may play an additional land on their next turn.
 
 > *“The wind keeps its own counsel.”*
 
@@ -224,7 +224,7 @@ The world itself begins to resist the party’s advance.
 
 **When Cleared:** Each player creates a Treasure.
 
-> *“The ruins hum with stolen thunder.”*
+> *“The ruins hum.”*
 
 ---
 
