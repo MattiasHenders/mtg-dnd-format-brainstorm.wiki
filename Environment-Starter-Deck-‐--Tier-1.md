@@ -1,10 +1,4 @@
-# STANDARD ENVIRONMENT DECK
-
-*A core adventure path through unknown realms — built for 3-6 adventurers and 1 BBEG.*
-
----
-
-## 🟢 TIER I — EXPLORATION (EASY)
+# TIER I — EXPLORATION (EASY)
 
 Gentle beginnings, minor monsters, and simple objectives. The world awakens.
 
