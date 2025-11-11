@@ -15,8 +15,11 @@ Gentle beginnings, minor monsters, and simple objectives. The world awakens.
 **Environment — Room**
 
 **Revealed Effect:** When revealed, each player creates a 1/1 green Insect creature token.
+
 **Static Effect:** Whenever a creature attacks, roll a d6. On 5–6, it gets +1/+0 until end of turn.
-**Progress —** When the party controls six or more creatures, clear this Environment.
+
+**Progress:** When the party controls six or more creatures, clear this Environment.
+
 **When Cleared:** Each player gains 2 life.
 
 > **Tier:** I
